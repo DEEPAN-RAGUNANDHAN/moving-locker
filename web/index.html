@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moving Locker: your shopping comes home in a locker only you can open</title>
+<meta name="description" content="Book a locker on wheels by size and material, lock it with your fingerprint, and it comes to your door when you want it. Try the simulator.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23182244'/><path d='M7 9h18v13H7z' fill='%23ffb31a'/><circle cx='16' cy='14.5' r='2.2' fill='%23182244'/><path d='M15 15h2v4h-2z' fill='%23182244'/><circle cx='11' cy='24' r='2.4' fill='%23fff'/><circle cx='21' cy='24' r='2.4' fill='%23fff'/></svg>">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<main id="view"><canvas id="c" aria-label="3D view of the town. Drag to look around."></canvas><div id="names" aria-hidden="true"></div>
+  <p id="hud"><b id="clock">10:00</b><span id="pace"></span><button id="snd" aria-pressed="false">Sound off</button></p>
+  <div id="toasts"></div>
+  <div id="foot"><div id="tour" hidden><p></p><button data-x="stop">Stop the example</button></div>
+  <div id="cams" role="group" aria-label="Camera"><button data-c="town" aria-pressed="true">Whole town</button><button data-c="cart" aria-pressed="false">Follow the cart</button></div></div>
+</main>
+<section id="app" aria-label="Moving Locker app">
+  <header><h1>Moving Locker</h1><nav><button data-t="book" aria-current="page">Book</button><button data-t="mine">My locker</button><button data-t="room">Control room</button><button data-t="how">Guide</button></nav></header>
+  <div id="page" tabindex="-1"></div>
+</section>
+<p id="live" class="sr" role="status"></p>
+<noscript>This simulator needs JavaScript.</noscript>
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "days": 12,
+  "carts": 3,
+  "bookings": 160,
+  "lockersUsed": 463,
+  "turnedAwayBecauseFull": 268,
+  "finishedPercent": 100,
+  "stopsOnTimePercent": 100,
+  "secondTrips": 12,
+  "kmPerBooking": 1.17,
+  "kmPerBookingIfEachHadItsOwnCart": 1.4,
+  "lessDrivingPercent": 16.7,
+  "falseAlarms": 0,
+  "cartHours": 486,
+  "tricksTried": 3000,
+  "tricksThatOpenedIt": 0,
+  "ownerStillCould": true,
+  "breakIns": 600,
+  "breakInsNoticedByShakingPercent": 88.3
+}
